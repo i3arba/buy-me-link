@@ -1,0 +1,44 @@
+<!-- In HTML, everything is a TAG. So, it's kind of like opening () or {}. But instead, a TAG is used. -->
+<!-- This particular TAG states that this is a HTML file -->
+<!DOCTYPE html>
+
+<!-- This is the page structure. Everything goes inside of this HTML tag. -->
+<html>
+
+<!-- First of All, we need to add a title. To do so, we need a HEAD tag -->
+<head>
+    <!-- Titles are the think that will name the page tab on a browser -->
+    <title> Buy me a $LINK </title>
+</head>
+
+<!-- Now, we need to add some content on this website. To do so, we need a BODY tad -->
+<!-- It will hold all the logic of the website -->
+<body>
+    <!-- First, we need some buttons to complete ao goal. -->
+        <!-- Our first button will be the Connect Button -->
+        <!-- Each button needs to have an ID, for us to identify them later on -->
+        <!-- Inside of the TAG, we add the button name -->
+    <button id="connectButton">Connect</button>
+    <!-- Second, we need to create the other buttons needed -->
+        <!-- First One is the balance button, that will simply query the contract's balance -->
+    <button id="balanceButton">Get Balance</button>
+        <!-- Then, for a better understanding, we also need a labe for the balance button -->
+    <label for="ethAmount">ETH Amount</label>
+    <!-- Third, we need a way to send money, which means an input field -->
+    <input id="ethAmountInput" placeholder="0.77"/>
+    <!-- Finally, the button that will, based on the input field, deposit the amount into the contract -->
+    <button type="button" id="donateButton"> Buy $LINK </button>
+    <!-- Withdraw Button -->
+    <button id="withdraw">Withdraw</button>
+    <!-- Challenge Button To Log Balance -->
+    <button id="amountDonated">Donated Amount</button>
+
+</body>
+
+<!-- HTML allow us to add JavaScript code directly inside of it -->
+<!-- However, to make it cleaner, we will use a separated file on import it on -->
+<!-- First of all, we say that this `script` TAG is getting the code from a particular path -->
+<!-- Then, we state that this is a module of this whole HTML page -->
+<script src="./main/index-ts.ts" type="module"></script>
+
+</html>
